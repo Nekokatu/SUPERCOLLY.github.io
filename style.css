@@ -5,9 +5,12 @@
   --sky:#64d9ff;
   --sky-deep:#39bde9;
   --blue:#3388ff;
+  --blue-text:#1f66dd;
+  --blue-deep:#1858c0;
   --yellow:#ffd84d;
   --green:#69d34b;
   --red:#ff625d;
+  --red-deep:#e84540;
   --pink:#ff88b7;
   --cream:#fffdf4;
   --ink:#24252b;
@@ -45,7 +48,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
 .centered{text-align:center}
 .section{position:relative;max-width:var(--max);margin:auto;padding:120px 5vw}
 .section-heading h2{font-size:clamp(48px,7vw,88px);letter-spacing:-.035em}
-.section-heading h2 span{color:var(--blue)}
+.section-heading h2 span{color:var(--blue-text)}
 .section-intro{max-width:900px;margin:24px auto 0;color:var(--muted);font-size:18px;line-break:strict;text-wrap:pretty}.section-intro span{display:block}
 
 
@@ -143,7 +146,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
   line-height:1;
 }
 .feature-card h3{font-size:34px}
-.feature-card p{font-size:14px;font-weight:700;color:#41444b}
+.feature-card p{font-size:14px;font-weight:700;color:var(--ink)}
 .game-note{
   margin-top:80px;
   padding:36px 42px;
@@ -161,7 +164,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
 
 .world-section{
   max-width:none;
-  background:var(--blue);
+  background:var(--blue-deep);
   color:#fff;
   padding-left:max(5vw,calc((100vw - var(--max))/2 + 5vw));
   padding-right:max(5vw,calc((100vw - var(--max))/2 + 5vw));
@@ -171,7 +174,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
   position:absolute;
   top:-50px;left:-5%;right:-5%;
   height:80px;
-  background:var(--blue);
+  background:var(--blue-deep);
   border-radius:50%;
 }
 .world-section .eyebrow{color:#bdeeff}
@@ -222,7 +225,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
   width:120px;height:120px;
   border:4px solid var(--ink);
   border-radius:50%;
-  background:var(--red);
+  background:var(--red-deep);
   color:#fff;
   font-family:"Baloo 2";
   font-size:34px;
@@ -299,7 +302,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:.9;margin:0;font-
 .github-link{border-color:var(--ink)}
 .discord-link{border-color:var(--ink)}
 .link-list a:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
-.link-upcoming{background:#edf0f2!important;color:#747b84}
+.link-upcoming{background:#edf0f2!important;color:#565e66}
 .link-upcoming b{font-size:10px;letter-spacing:.08em}
 
 .seo-keywords{
