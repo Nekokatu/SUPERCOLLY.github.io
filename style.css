@@ -417,3 +417,38 @@ footer strong{font-weight:900}
   .english-why { margin-bottom: 38px; }
   .japanese-why { padding-top: 28px; }
 }
+
+/* Retro 64 front (2026-12-13): evoke the N64 era without Nintendo assets */
+.eyebrow{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.retro-badge{
+  display:inline-block;margin:18px auto 0;padding:7px 18px;
+  background:var(--ink);color:var(--yellow);
+  border:3px solid var(--ink);border-radius:6px;
+  box-shadow:5px 5px 0 rgba(36,37,43,.35);
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  font-size:13px;font-weight:700;letter-spacing:.22em;
+  transform:rotate(-2deg);
+}
+.retro-tagline{margin:14px auto 0;font-size:15px;font-weight:800;letter-spacing:.14em;color:var(--blue-text)}
+.c-buttons{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.c-buttons span{width:18px;height:18px;border-radius:50%;border:3px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.c-buttons .c-yellow{background:var(--yellow)}
+.c-buttons .c-red{background:var(--red)}
+.c-buttons .c-blue{background:var(--blue)}
+.c-buttons .c-green{background:var(--green)}
+.press-start{
+  margin:18px auto 0;
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  font-size:13px;font-weight:700;letter-spacing:.3em;color:var(--ink);
+  animation:press-start-blink 1.2s steps(1) infinite;
+}
+@keyframes press-start-blink{0%,60%{opacity:1}61%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.press-start{animation:none}}
+.crt-frame{position:relative;overflow:hidden}
+.crt-frame:after{
+  content:"";position:absolute;inset:10px;border-radius:22px;pointer-events:none;
+  background:
+    repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px),
+    radial-gradient(ellipse at center,transparent 62%,rgba(0,0,0,.16) 100%);
+}
+.section-heading h2{text-shadow:4px 4px 0 rgba(36,37,43,.14)}
